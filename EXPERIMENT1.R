@@ -456,7 +456,7 @@ p_combined <- ggplot(all_seasons_df, aes(x = City, y = Alpha, color = Season, sh
 print(p_combined)
 
 ggsave(
-  filename = "alpha_all_seasons.png",
+  filename = "figures/alpha_all_seasons.png",
   plot = p_combined,
   bg = "white",
   width = 9,
@@ -465,7 +465,6 @@ ggsave(
 )
 
 # Weights by city and season
-dir.create("weights", recursive = TRUE, showWarnings = FALSE)
 
 weight_labels <- parse(text = paste0("w[", 1:N, "]"))
 weight_colors <- c("w1" = "royalblue", "w2" = "darkorange", "w3" = "forestgreen", "w4" = "purple", "w5" = "gold")
@@ -521,7 +520,7 @@ for (s in levels(all_weights_df$Season)) {
   print(p_season)
   
   ggsave(
-    filename = paste0("weights/weights_", tolower(s), ".png"),
+    filename = paste0("figures/weights_", tolower(s), ".png"),
     plot = p_season,
     bg = "white",
     width = 9,
