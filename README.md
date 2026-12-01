@@ -45,7 +45,7 @@ setwd("..")               # Return to the main repository directory
 Run from the **main repository directory** (`Code Github/`):
 
 ```r
-source("EXPERIMENT 1.R")
+source("EXPERIMENT1.R")
 ```
 
 All figures are saved automatically under `results/figures/`.
@@ -57,7 +57,7 @@ All figures are saved automatically under `results/figures/`.
 Run from the **main repository directory** (`Code Github/`), treating each of the 5 GCMs in turn (`Model1`–`Model5`) as the pseudo-reference across one calibration period (1981–2010) and three future validation periods (2011–2040, 2041–2070, 2071–2100):
 
 ```r
-source("EXPERIMENT 2.R")
+source("EXPERIMENT2.R")
 ```
 
 ---
